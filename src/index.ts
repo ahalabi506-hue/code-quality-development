@@ -1,13 +1,23 @@
-import { ERROR_MESSAGES } from "./assets/error-messages";
+import { ERROR_MESSAGES } from "./assets/error-messages.ts";
 
-export function sayHello(name) {
-  if (typeof name !== "string") {
-    throw new Error(ERROR_MESSAGES.stringError);
-  }
-  // change this to an error !!!
-  return `Hello ${name.toUpperCase()}`;
+export function sayHello(name: string) {
+    if (typeof name !== "string") {
+        throw new Error(ERROR_MESSAGES.stringErr);
+    }
+
+    return `Hello ${name.toUpperCase()}`;
 }
 
-// console.log(sayHello({name: "susan"}));
 
-// console.log("finished ...");
+
+
+
+
+
+// try {
+//   console.log(sayHello(true));
+// }
+
+// console.log(
+//   "this is a very important part of the code that needs to be executed ....."
+// );

@@ -1,5 +1,5 @@
-export const ERROR_MESSAGES: Record<string, string> = {
-  stringError: "gimme a string maaaan !!!",
-  connectionError: "Could not connect to the thing ...",
-  emailError: "Invalid Email provided"
+export const ERROR_MESSAGES = {
+    stringErr: "name needs to be a string !!!",
+    connectionErr: "your connection not good !",
+    emailError: "invalid email",
 };

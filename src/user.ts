@@ -19,6 +19,6 @@ export function createUser(input: any): User {
     };
     return createdUser;
 } else {
-    throw Error(ERROR_MESSAGES.emailError);
+    throw new Error(ERROR_MESSAGES.emailError);
 }
 };
